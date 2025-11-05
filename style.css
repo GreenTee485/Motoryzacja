@@ -1,0 +1,51 @@
+html {
+    height: 100%;
+    background-color: #0cc0df;
+}
+
+.logo {
+    display: block;
+    margin: auto;
+}
+
+header {
+    font-family: 'Courier New', Courier, monospace;
+    color: white;
+}
+
+body {
+    font-family: 'Courier New', Courier, monospace;
+
+    h2 {
+        text-align: left;
+    }
+
+    p {
+        text-align: left;
+    }
+}
+
+.delorian_img {
+    height: 300px;
+    width: 500px;
+    display: block;
+    margin: auto;
+}
+
+.timecop_img {
+    height: 300px;
+    width: 500px;
+    display: block;
+    margin: auto;
+
+}
+
+
+
+footer {
+    text-align: center;
+}
+
+.footer_hr {
+    border-style: dotted;
+}
